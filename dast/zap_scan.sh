@@ -20,7 +20,7 @@ echo "[i] Using image: ${ZAP_IMAGE}"
 echo "[i] Reports will be saved to ${REPORT_DIR}"
 
 docker run --rm \
-  --network host \
+  --network "${ZAP_NETWORK:-host}" \
   --user root \
   -v "${REPORT_DIR}:/zap/wrk:rw" \
   "${ZAP_IMAGE}" \
