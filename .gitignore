@@ -1,0 +1,4 @@
+/venv/
+__pycache__/
+*.pyc
+/vulnerable-app/app_fixed.py
